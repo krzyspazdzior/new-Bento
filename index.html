@@ -4,11 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090a0f">
-  <title>New Tab — Bento</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%2264%22 x2=%2264%22 y2=%220%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop stop-color=%22%237c3aed%22/%3E%3Cstop offset=%221%22 stop-color=%22%2360a5fa%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2218%22 fill=%22%230d0f17%22/%3E%3Cpath d=%22M17 17h30v11H29v8h14v11H29v9H17z%22 fill=%22url(%23g)%22/%3E%3C/svg%3E">
+  <title>Homepage</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
   <style>
     :root{color-scheme:dark;--bg:#090a0f;--card:rgba(19,22,34,.76);--line:rgba(255,255,255,.085);--muted:#8e92a4;--purple:#8b5cf6;--blue:#3b82f6;--white:#f6f5fb}
     *{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;min-height:100vh;color:var(--white);font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 18% 12%,rgba(99,102,241,.13),transparent 35%),radial-gradient(ellipse at 82% 86%,rgba(124,58,237,.11),transparent 34%),var(--bg);display:grid;place-items:center;padding:30px}
@@ -17,6 +19,9 @@
     .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(210px,1fr));gap:16px;min-height:450px}.card{--glow:rgba(139,92,246,.2);position:relative;overflow:hidden;height:100%;min-width:0;padding:20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.035),transparent 45%),var(--card);backdrop-filter:blur(16px);box-shadow:inset 0 1px rgba(255,255,255,.035);transition:transform .28s,border-color .28s,box-shadow .28s}.card:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 90% 0%,rgba(124,58,237,.12),transparent 55%);opacity:.7}.card:hover{transform:translateY(-2px);border-color:rgba(139,92,246,.55);box-shadow:0 12px 35px var(--glow),inset 0 0 30px rgba(124,58,237,.09)}.card>*{position:relative}.main-card{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;border-color:rgba(139,92,246,.34);box-shadow:0 0 28px rgba(124,58,237,.09),inset 0 0 34px rgba(124,58,237,.07)}.main-card:after{content:"";position:absolute;width:340px;height:340px;right:-130px;bottom:-180px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.25),rgba(59,130,246,.06) 45%,transparent 72%);filter:blur(10px);pointer-events:none}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.label{margin:0;color:#e5e3ee;font-size:13px;font-weight:600}.dots{color:#85899b;letter-spacing:2px;font-size:13px}.large-slots{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:16px}.large-slot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;min-height:0;border:1px dashed rgba(184,174,220,.25);border-radius:17px;background:rgba(8,10,17,.24);color:#aaaabc;text-decoration:none;transition:.22s}.large-slot:hover{border-style:solid;border-color:rgba(168,85,247,.68);background:rgba(124,58,237,.1);box-shadow:inset 0 0 25px rgba(124,58,237,.12),0 0 20px rgba(124,58,237,.1)}.large-plus{width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(168,85,247,.4);border-radius:14px;color:#c4b5fd;font-weight:400}.large-slot .slot-name{font-size:12px;color:#b9b6c8;text-align:center;min-height:1em}.large-slot .bi{font-size:21px}.gemini-icon{width:21px;height:21px;display:block}.large-slot .gemini-icon{width:24px;height:24px}.gemini-icon{width:21px;height:21px;display:block}.large-slot .gemini-icon{width:24px;height:24px}.gemini-icon{width:21px;height:21px;display:block}.large-slot .gemini-icon{width:24px;height:24px}
     .small-card{display:flex;flex-direction:column}.small-card .section-head{margin-bottom:14px}.compact-slots{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px}.compact-slot{display:grid;place-items:center;min-height:0;border:1px solid rgba(184,174,220,.19);border-radius:14px;background:rgba(8,10,17,.24);color:#bda8ff;text-decoration:none;font-size:23px;font-weight:300;transition:.22s}.compact-slot:hover{border-color:rgba(168,85,247,.65);background:rgba(124,58,237,.11);color:#e3d8ff;box-shadow:inset 0 0 20px rgba(124,58,237,.12),0 0 18px rgba(124,58,237,.1)}.compact-slot .bi{font-size:20px}.gemini-icon,.custom-icon{width:21px;height:21px;display:block}.large-slot .gemini-icon,.large-slot .custom-icon{width:24px;height:24px}.compact-slot .gemini-icon,.compact-slot .custom-icon{width:20px;height:20px}
     .popup-backdrop{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:20px;background:rgba(3,4,8,.62);backdrop-filter:blur(7px)}.popup-backdrop.open{display:grid}.popup{width:min(360px,100%);padding:22px;border:1px solid rgba(184,174,220,.22);border-radius:20px;background:rgba(17,19,30,.97);box-shadow:0 22px 70px rgba(0,0,0,.58),0 0 30px rgba(124,58,237,.15)}.popup-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.popup-head h2{margin:0;font-size:16px}.popup-close{width:30px;height:30px;border:1px solid var(--line);border-radius:9px;background:transparent;color:#c5c3d2;font-size:20px;cursor:pointer}.field{display:grid;gap:7px;margin:12px 0}.field label{font-size:11px;color:#aaa9ba}.field input,.field select,.field textarea{width:100%;padding:0 11px;border:1px solid var(--line);border-radius:11px;outline:0;background:#0d0f17;color:var(--white);font:12px 'Plus Jakarta Sans',sans-serif}.field input,.field select{height:42px}.field textarea{padding:10px;resize:vertical;font:11px Consolas,monospace}.custom-svg-field[hidden]{display:none}.shortcut-wrap{position:relative;width:100%;height:100%;min-width:0;min-height:0}.large-slot,.compact-slot{width:100%;height:100%}.delete-shortcut{position:absolute;z-index:3;top:7px;right:7px;width:29px;height:29px;display:grid;place-items:center;padding:0;border:1px solid rgba(248,113,113,.42);border-radius:9px;background:rgba(22,12,24,.92);color:#fca5a5;font-size:14px;opacity:0;pointer-events:none;transform:translateY(-3px);transition:.2s;cursor:pointer}.shortcut-wrap.delete-ready .delete-shortcut{opacity:1;pointer-events:auto;transform:translateY(0)}.delete-shortcut:hover{background:#7f1d36;color:white;box-shadow:0 0 15px rgba(248,113,113,.35)}.compact-slot .bi{font-size:20px}.gemini-icon,.custom-icon{width:21px;height:21px;display:block}.large-slot .gemini-icon,.large-slot .custom-icon{width:24px;height:24px}.compact-slot .gemini-icon,.compact-slot .custom-icon{width:20px;height:20px}.gemini-icon{width:21px;height:21px;display:block}.large-slot .gemini-icon{width:24px;height:24px}.compact-slot .gemini-icon{width:20px;height:20px}.field input:focus,.field select:focus,.field textarea:focus{border-color:rgba(168,85,247,.65);box-shadow:0 0 16px rgba(124,58,237,.12)}.icon-choice{display:grid;grid-template-columns:1fr 42px;gap:8px;align-items:center}.icon-preview{height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:11px;background:#0d0f17;color:#c4b5fd;font-size:19px}.popup-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}.popup-actions button{height:38px;padding:0 15px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.04);color:#d8d6e2;font:600 12px 'Plus Jakarta Sans',sans-serif;cursor:pointer}.popup-actions .confirm{border-color:rgba(168,85,247,.5);background:linear-gradient(110deg,rgba(124,58,237,.75),rgba(59,130,246,.65));color:white;box-shadow:0 4px 16px rgba(124,58,237,.18)}.popup-actions button:hover{filter:brightness(1.15)}
+.save-toast{position:fixed;left:20px;bottom:20px;z-index:20;max-width:min(420px,calc(100vw - 40px));padding:12px 16px;border:1px solid rgba(168,85,247,.35);border-radius:13px;background:rgba(17,19,30,.96);color:#e4def5;font-size:12px;box-shadow:0 12px 35px rgba(0,0,0,.4),0 0 20px rgba(124,58,237,.12);opacity:0;transform:translateY(8px);pointer-events:none;transition:.22s}.save-toast.visible{opacity:1;transform:translateY(0)}.portable-export{position:fixed;right:20px;bottom:20px;z-index:19;padding:10px 13px;border:1px solid rgba(168,85,247,.38);border-radius:11px;background:rgba(17,19,30,.96);color:#e4def5;font:inherit;font-size:11px;font-weight:500;cursor:pointer}.portable-export:hover{border-color:rgba(168,85,247,.72);box-shadow:0 0 18px rgba(124,58,237,.18)}.portable-export[hidden]{display:none}
+.github-connect{position:fixed;right:20px;bottom:20px;z-index:25;width:50px;height:50px;display:grid;place-items:center;padding:0;border:1px solid rgba(168,85,247,.42);border-radius:16px;background:rgba(17,19,30,.96);color:#c4b5fd;font-size:20px;cursor:pointer;box-shadow:0 8px 26px rgba(0,0,0,.35),0 0 18px rgba(124,58,237,.12);transition:.22s}.github-connect:hover{border-color:rgba(168,85,247,.8);box-shadow:0 0 24px rgba(124,58,237,.28)}.github-card .portable-export{position:static;display:block;width:100%;margin-top:12px;padding:10px 13px;border:1px solid rgba(168,85,247,.38);border-radius:11px;background:rgba(255,255,255,.04);color:#e4def5;font:inherit;font-size:11px;font-weight:500;cursor:pointer}.github-card .portable-export:hover{border-color:rgba(168,85,247,.72);box-shadow:0 0 18px rgba(124,58,237,.18)}.github-card .portable-export[hidden]{display:none}.save-toast{left:50%;bottom:82px;transform:translate(-50%,8px)}.save-toast.visible{transform:translate(-50%,0)}
+.github-backdrop{position:fixed;inset:0;z-index:30;display:none;place-items:center;padding:20px;background:rgba(3,4,8,.68);backdrop-filter:blur(8px)}.github-backdrop.open{display:grid}.github-card{width:min(440px,100%);padding:24px;border:1px solid rgba(184,174,220,.22);border-radius:21px;background:rgba(17,19,30,.98);box-shadow:0 24px 80px rgba(0,0,0,.58),0 0 32px rgba(124,58,237,.15)}.github-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.github-head h2{margin:0;font-size:17px}.github-copy{margin:0 0 16px;color:var(--muted);font-size:12px;line-height:1.6}.github-copy a{color:#c4b5fd}.github-card label{display:block;margin:10px 0 7px;color:#aaa9ba;font-size:11px}.github-card input{width:100%;height:42px;padding:0 11px;border:1px solid var(--line);border-radius:11px;outline:0;background:#0d0f17;color:var(--white);font:12px 'Plus Jakarta Sans',sans-serif}.github-card input:focus{border-color:rgba(168,85,247,.65)}.github-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:17px}.github-actions button{height:38px;padding:0 14px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.04);color:#d8d6e2;font:600 12px 'Plus Jakarta Sans',sans-serif;cursor:pointer}.github-actions .github-save{border-color:rgba(168,85,247,.5);background:linear-gradient(110deg,rgba(124,58,237,.75),rgba(59,130,246,.65));color:white}.github-actions button:hover{filter:brightness(1.15)}.github-status{min-height:17px;margin:12px 0 0;color:#a78bfa;font-size:11px}
     @media(max-width:760px){body{padding:22px 16px}.shell{width:calc((100vw - 32px)/1.1)}.top{grid-template-columns:1fr;gap:18px}.search{height:52px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(370px,auto) repeat(2,minmax(190px,auto));min-height:0;gap:14px}.main-card{grid-column:span 2;grid-row:auto}.small-card{min-height:190px}}
     @media(max-width:430px){.grid{grid-template-rows:minmax(340px,auto) repeat(2,minmax(170px,auto));gap:12px}.card{padding:16px;border-radius:17px}.large-slots{gap:10px}.large-slot{gap:9px}.large-plus{width:39px;height:39px;border-radius:12px}.large-slot .slot-name{font-size:11px}.compact-slots{gap:9px}.hint{display:none}.popup{padding:18px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
@@ -38,93 +43,127 @@
       <article class="card small-card"><div class="section-head"><h2 class="label">Pozostałe</h2><span class="dots" aria-hidden="true">•••</span></div><div class="compact-slots"><a class="compact-slot shortcut" href="#" aria-label="Dodaj skrót">+</a><a class="compact-slot shortcut" href="#" aria-label="Dodaj skrót">+</a><a class="compact-slot shortcut" href="#" aria-label="Dodaj skrót">+</a><a class="compact-slot shortcut" href="#" aria-label="Dodaj skrót">+</a></div></article>
     </section>
   </main>
+  <div class="save-toast" id="saveToast" role="status" aria-live="polite"></div>
   <div class="popup-backdrop" id="popupBackdrop"><form class="popup" id="shortcutForm" role="dialog" aria-modal="true" aria-labelledby="popupTitle"><div class="popup-head"><h2 id="popupTitle">Nowy skrót</h2><button class="popup-close" id="popupClose" type="button" aria-label="Zamknij">×</button></div><div class="field"><label for="shortcutName">Nazwa skrótu</label><input id="shortcutName" type="text" maxlength="28" placeholder="np. Moja strona" required></div><div class="field"><label for="shortcutUrl">Link</label><input id="shortcutUrl" type="url" placeholder="https://example.com" required></div><div class="field"><label for="shortcutIcon">Ikona Bootstrap</label><div class="icon-choice"><select id="shortcutIcon"><option value="globe2">Globus</option><option value="google">Google</option><option value="gemini">Gemini</option><option value="youtube">YouTube</option><option value="github">GitHub</option><option value="discord">Discord</option><option value="spotify">Spotify</option><option value="envelope">Poczta</option><option value="calendar3">Kalendarz</option><option value="camera">Aparat</option><option value="controller">Gry</option><option value="music-note-beamed">Muzyka</option><option value="play-fill">Odtwarzaj</option><option value="file-earmark-text">Dokument</option><option value="bag">Sklep</option><option value="star">Ulubione</option><option value="house">Dom</option><option value="code-slash">Kod</option><option value="image">Zdjęcia</option><option value="custom">Własna ikona SVG</option></select><span class="icon-preview"><i class="bi bi-globe2"></i></span></div></div><div class="field custom-svg-field" id="customSvgField" hidden><label for="customSvg">Wklej kod ikony &lt;svg&gt;</label><textarea id="customSvg" rows="5" placeholder="&lt;svg viewBox=&quot;0 0 24 24&quot; …&gt;…&lt;/svg&gt;"></textarea></div><div class="popup-actions"><button id="popupCancel" type="button">Anuluj</button><button class="confirm" type="submit">Utwórz skrót</button></div></form></div>
-<script>    const clockEl=document.getElementById('clock');
+<button class="github-connect" id="githubConnect" type="button" aria-label="Ustawienia" title="Ustawienia"><i class="bi bi-gear-fill" aria-hidden="true"></i></button>
+<div class="github-backdrop" id="githubBackdrop"><section class="github-card" role="dialog" aria-modal="true" aria-labelledby="githubTitle"><div class="github-head"><h2 id="githubTitle">Ustawienia</h2><button class="popup-close" id="githubClose" type="button" aria-label="Zamknij">×</button></div><p class="github-copy">Aby zapisywać skróty na GitHub Pages, utwórz fine-grained token dla repozytorium <strong>krzyspazdzior/new-Bento</strong> z uprawnieniem <strong>Contents: Read and write</strong>. Ogranicz go do tego repozytorium. Token zostanie zapisany tylko w tej przeglądarce i nie trafi do repo.<br><a href="https://github.com/settings/personal-access-tokens/new?name=Bento%20New%20Tab&amp;target_name=krzyspazdzior&amp;expires_in=90&amp;contents=write" target="_blank" rel="noopener">Utwórz fine-grained token</a></p><label for="githubToken">Token</label><input id="githubToken" type="password" autocomplete="off" placeholder="github_pat_…"><div class="github-actions"><button id="githubDisconnect" type="button">Odłącz</button><button class="github-save" id="githubSave" type="button">Połącz i zapisz</button></div><button class="portable-export" id="portableExport" type="button" hidden>Pobierz skróty do przeniesienia</button><p class="github-status" id="githubStatus" aria-live="polite"></p></section></div>
+<script>
+    const clockEl=document.getElementById('clock');
     const dateEl=document.getElementById('date');
     const updateTime=()=>{const now=new Date();clockEl.textContent=new Intl.DateTimeFormat('pl-PL',{hour:'2-digit',minute:'2-digit',hour12:false}).format(now);dateEl.textContent=new Intl.DateTimeFormat('pl-PL',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now)};
     updateTime();setInterval(updateTime,1000);
 
-    const storageKey='bento-shortcuts-v1';
+    const OWNER='krzyspazdzior',REPO='new-Bento',BRANCH='main',CONFIG_PATH='shortcuts.json';
+    const STORAGE_KEY='bento-shortcuts-v1',TOKEN_KEY='bento-github-token';
+    const CONTENTS_URL=`https://api.github.com/repos/${OWNER}/${REPO}/contents/${CONFIG_PATH}`;
     const shortcuts=[...document.querySelectorAll('.shortcut')];
-    let saved={};
-    try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch{}
-    const popup=document.getElementById('popupBackdrop');
-    const form=document.getElementById('shortcutForm');
-    const nameInput=document.getElementById('shortcutName');
-    const urlInput=document.getElementById('shortcutUrl');
-    const iconSelect=document.getElementById('shortcutIcon');
-    const customSvg=document.getElementById('customSvg');
-    const customSvgField=document.getElementById('customSvgField');
-    const iconPreview=document.querySelector('.icon-preview');
-    let activeShortcut=null;
+    const toast=document.getElementById('saveToast');let toastTimer;
+    const notify=message=>{toast.textContent=message;toast.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('visible'),4800)};
+    const popup=document.getElementById('popupBackdrop'),form=document.getElementById('shortcutForm');
+    const nameInput=document.getElementById('shortcutName'),urlInput=document.getElementById('shortcutUrl');
+    const iconSelect=document.getElementById('shortcutIcon'),customSvg=document.getElementById('customSvg');
+    const customSvgField=document.getElementById('customSvgField'),iconPreview=document.querySelector('.icon-preview');
+    const githubButton=document.getElementById('githubConnect'),githubBackdrop=document.getElementById('githubBackdrop');
+    const githubTokenInput=document.getElementById('githubToken'),githubStatus=document.getElementById('githubStatus');
+    let activeShortcut=null,token=localStorage.getItem(TOKEN_KEY)||'',saved={},pendingLocalChanges=false;
+    let localSaved={};try{localSaved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}')||{}}catch{}
     const parseCustomSvg=source=>{
-      const parsed=new DOMParser().parseFromString(source,'image/svg+xml');
-      const root=parsed.documentElement;
+      const parsed=new DOMParser().parseFromString(source,'image/svg+xml'),root=parsed.documentElement;
       if(root.localName!=='svg'||parsed.querySelector('parsererror'))return null;
-      const allowedTags=new Set(['svg','g','path','circle','rect','line','polyline','polygon','ellipse','defs','linearGradient','radialGradient','stop']);
-      const allowedAttrs=new Set(['viewBox','width','height','fill','stroke','stroke-width','stroke-linecap','stroke-linejoin','d','points','cx','cy','r','rx','ry','x','y','x1','y1','x2','y2','offset','stop-color','stop-opacity','fill-rule','opacity','transform','id','gradientUnits','gradientTransform']);
-      const cleanNode=node=>{
-        [...node.children].forEach(child=>{if(!allowedTags.has(child.localName)){child.remove();return}cleanNode(child)});
-        [...node.attributes].forEach(attr=>{if(!allowedAttrs.has(attr.name)||(/url\((?!\s*#)/i.test(attr.value)))node.removeAttribute(attr.name)});
-      };
-      cleanNode(root);
+      const tags=new Set(['svg','g','path','circle','rect','line','polyline','polygon','ellipse','defs','linearGradient','radialGradient','stop']);
+      const attrs=new Set(['viewBox','width','height','fill','stroke','stroke-width','stroke-linecap','stroke-linejoin','d','points','cx','cy','r','rx','ry','x','y','x1','y1','x2','y2','offset','stop-color','stop-opacity','fill-rule','opacity','transform','id','gradientUnits','gradientTransform']);
+      const clean=node=>{[...node.children].forEach(child=>{if(!tags.has(child.localName)){child.remove();return}clean(child)});[...node.attributes].forEach(a=>{if(!attrs.has(a.name)||(/url\((?!\s*#)/i.test(a.value)))node.removeAttribute(a.name)})};clean(root);
       const svg=document.importNode(root,true);svg.setAttribute('viewBox',svg.getAttribute('viewBox')||'0 0 24 24');svg.setAttribute('fill','currentColor');svg.setAttribute('role','img');svg.setAttribute('aria-label','Własna ikona');svg.setAttribute('focusable','false');svg.classList.add('custom-icon');return svg;
     };
     const renderIcon=(holder,data)=>{
-      if(data.icon==='custom'){
-        const svg=parseCustomSvg(data.svg||'');if(svg){holder.replaceChildren(svg);return true}return false;
-      }
+      if(data.icon==='custom'){const svg=parseCustomSvg(data.svg||'');if(svg){holder.replaceChildren(svg);return true}return false}
       if(data.icon==='gemini'){
         const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('role','img');svg.setAttribute('aria-label','Gemini');svg.setAttribute('fill','currentColor');svg.classList.add('gemini-icon');
         const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d','M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81');svg.append(path);holder.replaceChildren(svg);return true;
       }
       const icon=document.createElement('i');icon.className=`bi bi-${data.icon}`;icon.setAttribute('aria-hidden','true');holder.replaceChildren(icon);return true;
     };
-    const shortcutHolder=link=>link.classList.contains('large-slot')?link.querySelector('.large-plus'):link;
-    const updateShortcut=(link,data)=>{
-      link.href=data.url;link.dataset.configured='true';link.setAttribute('aria-label',data.name);
-      if(link.classList.contains('large-slot'))link.querySelector('.slot-name').textContent=data.name;
-      renderIcon(shortcutHolder(link),data);
+    const holderFor=link=>link.classList.contains('large-slot')?link.querySelector('.large-plus'):link;
+    const applySaved=()=>shortcuts.forEach((link,index)=>{const item=saved[index];if(item?.url&&item?.name&&item?.icon){link.href=item.url;link.dataset.configured='true';link.setAttribute('aria-label',item.name);if(link.classList.contains('large-slot'))link.querySelector('.slot-name').textContent=item.name;renderIcon(holderFor(link),item)}else{link.href='#';delete link.dataset.configured;link.setAttribute('aria-label','Dodaj skrót');if(link.classList.contains('large-slot'))link.querySelector('.slot-name').textContent='Dodaj skrót';holderFor(link).replaceChildren(document.createTextNode('+'))}});
+    const githubHeaders=auth=>({'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(auth?{Authorization:`Bearer ${auth}`}:{})});
+    const readRepositoryFile=async(auth=token)=>{
+      const response=await fetch(`${CONTENTS_URL}?ref=${encodeURIComponent(BRANCH)}&cache=${Date.now()}`,{headers:githubHeaders(auth),cache:'no-store'});
+      if(response.status===404)return{sha:null,data:{}};
+      if(!response.ok)throw new Error(response.status===401?'Token GitHub jest nieprawidłowy lub wygasł.':`GitHub API zwróciło błąd ${response.status}.`);
+      const file=await response.json();const bytes=Uint8Array.from(atob((file.content||'').replace(/\s/g,'')),c=>c.charCodeAt(0));
+      return{sha:file.sha,data:JSON.parse(new TextDecoder().decode(bytes))};
     };
-    const persist=()=>localStorage.setItem(storageKey,JSON.stringify(saved));
-    const clearShortcut=(link,index)=>{
-      delete saved[index];persist();link.href='#';delete link.dataset.configured;link.setAttribute('aria-label','Dodaj skrót');
-      if(link.classList.contains('large-slot'))link.querySelector('.slot-name').textContent='Dodaj skrót';
-      shortcutHolder(link).replaceChildren(document.createTextNode('+'));
+    const encodeBase64=text=>{const bytes=new TextEncoder().encode(text);let binary='';for(let i=0;i<bytes.length;i+=0x8000)binary+=String.fromCharCode(...bytes.subarray(i,i+0x8000));return btoa(binary)};
+    const writeRepositoryFile=async()=>{
+      if(!token)throw new Error('Najpierw połącz stronę z GitHub.');
+      const remote=await readRepositoryFile(token);const content=JSON.stringify(saved,null,2)+'\n';
+      if(remote.sha&&JSON.stringify(remote.data)===JSON.stringify(saved))return false;
+      const body={message:'Update Bento shortcuts',content:encodeBase64(content),branch:BRANCH};if(remote.sha)body.sha=remote.sha;
+      const response=await fetch(CONTENTS_URL,{method:'PUT',headers:{...githubHeaders(token),'Content-Type':'application/json'},body:JSON.stringify(body)});
+      if(!response.ok){const detail=await response.json().catch(()=>({}));throw new Error(detail.message||`Nie udało się zapisać (HTTP ${response.status}).`)}
+      localStorage.setItem(STORAGE_KEY,JSON.stringify(saved));pendingLocalChanges=false;return true;
     };
-    const closePopup=()=>{popup.classList.remove('open');activeShortcut=null};
+    const saveOrQueue=async()=>{
+      localStorage.setItem(STORAGE_KEY,JSON.stringify(saved));pendingLocalChanges=true;
+      if(!token){notify('Skrót zapisany na tym urządzeniu. Połącz GitHub, aby zapisać go w repo.');return false}
+      try{await writeRepositoryFile();notify('Skróty zapisane w repozytorium GitHub.');return true}
+      catch(error){notify(`${error.message} Zmiana została zachowana na tym urządzeniu.`);return false}
+    };
+    const decodeButton=document.getElementById('portableExport');
+    const exportLocal=()=>{const blob=new Blob([JSON.stringify(localSaved,null,2)+'\n'],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='shortcuts.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);notify('Pobrano lokalne skróty jako shortcuts.json.')};
+    decodeButton.hidden=true;decodeButton.addEventListener('click',exportLocal);
+    const closeShortcutPopup=()=>{popup.classList.remove('open');activeShortcut=null};
     shortcuts.forEach((link,index)=>{
-      const wrapper=document.createElement('span');wrapper.className='shortcut-wrap';link.parentElement.insertBefore(wrapper,link);wrapper.append(link);
-      const trash=document.createElement('button');trash.type='button';trash.className='delete-shortcut';trash.setAttribute('aria-label','Usuń skrót');trash.title='Usuń skrót';trash.innerHTML='<i class="bi bi-trash3-fill" aria-hidden="true"></i>';wrapper.append(trash);
-      let hoverTimer;
-      wrapper.addEventListener('pointerenter',()=>{if(link.dataset.configured==='true')hoverTimer=setTimeout(()=>wrapper.classList.add('delete-ready'),5000)});
-      wrapper.addEventListener('pointerleave',()=>{clearTimeout(hoverTimer);wrapper.classList.remove('delete-ready')});
-      trash.addEventListener('click',event=>{event.preventDefault();event.stopPropagation();clearShortcut(link,index);wrapper.classList.remove('delete-ready')});
-      if(saved[index]?.url&&saved[index]?.name&&saved[index]?.icon)updateShortcut(link,saved[index]);
-      link.addEventListener('click',event=>{
-        if(link.dataset.configured==='true')return;
-        event.preventDefault();activeShortcut={link,index};form.reset();customSvg.setCustomValidity('');updatePreview();popup.classList.add('open');nameInput.focus();
-      });
+      const wrap=document.createElement('span');wrap.className='shortcut-wrap';link.parentElement.insertBefore(wrap,link);wrap.append(link);
+      const trash=document.createElement('button');trash.type='button';trash.className='delete-shortcut';trash.setAttribute('aria-label','Usuń skrót');trash.title='Usuń skrót';trash.innerHTML='<i class="bi bi-trash3-fill" aria-hidden="true"></i>';wrap.append(trash);
+      let hoverTimer;wrap.addEventListener('pointerenter',()=>{if(link.dataset.configured==='true')hoverTimer=setTimeout(()=>wrap.classList.add('delete-ready'),5000)});wrap.addEventListener('pointerleave',()=>{clearTimeout(hoverTimer);wrap.classList.remove('delete-ready')});
+      trash.addEventListener('click',async event=>{event.preventDefault();event.stopPropagation();delete saved[index];applySaved();await saveOrQueue();wrap.classList.remove('delete-ready')});
+      link.addEventListener('click',event=>{if(link.dataset.configured==='true')return;event.preventDefault();activeShortcut={link,index};form.reset();customSvg.setCustomValidity('');updatePreview();popup.classList.add('open');nameInput.focus()});
     });
-    const updatePreview=()=>{
-      const custom=iconSelect.value==='custom';customSvgField.hidden=!custom;customSvg.required=custom;
-      if(custom){const svg=parseCustomSvg(customSvg.value);if(svg)iconPreview.replaceChildren(svg);else iconPreview.replaceChildren(document.createTextNode('+'));customSvg.setCustomValidity('')}
-      else renderIcon(iconPreview,{icon:iconSelect.value});
-    };
+    const updatePreview=()=>{const custom=iconSelect.value==='custom';customSvgField.hidden=!custom;customSvg.required=custom;if(custom){const svg=parseCustomSvg(customSvg.value);if(svg)iconPreview.replaceChildren(svg);else iconPreview.replaceChildren(document.createTextNode('+'));customSvg.setCustomValidity('')}else renderIcon(iconPreview,{icon:iconSelect.value})};
     iconSelect.addEventListener('change',updatePreview);customSvg.addEventListener('input',updatePreview);
-    document.getElementById('popupClose').addEventListener('click',closePopup);
-    document.getElementById('popupCancel').addEventListener('click',closePopup);
-    popup.addEventListener('click',event=>{if(event.target===popup)closePopup()});
-    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&popup.classList.contains('open'))closePopup()});
-    form.addEventListener('submit',event=>{
+    document.getElementById('popupClose').addEventListener('click',closeShortcutPopup);document.getElementById('popupCancel').addEventListener('click',closeShortcutPopup);popup.addEventListener('click',event=>{if(event.target===popup)closeShortcutPopup()});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape'){popup.classList.remove('open');githubBackdrop.classList.remove('open')}});
+    form.addEventListener('submit',async event=>{
       event.preventDefault();if(!activeShortcut||!form.reportValidity())return;
       const data={name:nameInput.value.trim(),url:urlInput.value.trim(),icon:iconSelect.value};
       if(data.icon==='custom'){data.svg=customSvg.value.trim();if(!parseCustomSvg(data.svg)){customSvg.setCustomValidity('Wklej poprawny kod SVG.');customSvg.reportValidity();return}customSvg.setCustomValidity('')}
-      if(!data.name||!data.url)return;
-      saved[activeShortcut.index]=data;persist();updateShortcut(activeShortcut.link,data);closePopup();
-    });  </script>
+      if(!data.name||!data.url)return;saved[activeShortcut.index]=data;applySaved();closeShortcutPopup();await saveOrQueue();
+    });
+    const closeGithub=()=>githubBackdrop.classList.remove('open');
+    githubButton.addEventListener('click',()=>{githubTokenInput.value=token;githubStatus.textContent=token?'Token zapisany w tej przeglądarce.':'Token nie jest jeszcze skonfigurowany.';githubBackdrop.classList.add('open');githubTokenInput.focus()});
+    document.getElementById('githubClose').addEventListener('click',closeGithub);githubBackdrop.addEventListener('click',event=>{if(event.target===githubBackdrop)closeGithub()});
+    document.getElementById('githubDisconnect').addEventListener('click',()=>{token='';localStorage.removeItem(TOKEN_KEY);githubTokenInput.value='';githubStatus.textContent='Token odłączony. Skróty pozostają w repozytorium.';githubButton.setAttribute('aria-label','Ustawienia');githubButton.title='Ustawienia'});
+    document.getElementById('githubSave').addEventListener('click',async()=>{
+      const candidate=githubTokenInput.value.trim();if(!candidate){githubStatus.textContent='Wklej fine-grained token.';return}
+      githubStatus.textContent='Sprawdzam dostęp do repozytorium…';
+      try{
+        const remote=await readRepositoryFile(candidate);token=candidate;localStorage.setItem(TOKEN_KEY,token);githubButton.setAttribute('aria-label','Ustawienia — GitHub połączono');githubButton.title='Ustawienia — GitHub połączono';
+        if(pendingLocalChanges){saved={...remote.data,...saved};applySaved();await writeRepositoryFile()}
+        else{saved=remote.data;localStorage.setItem(STORAGE_KEY,JSON.stringify(saved));applySaved()}
+        githubStatus.textContent='Połączono. Skróty są synchronizowane z repozytorium.';notify('GitHub połączony — skróty wczytane z repo.');
+      }catch(error){githubStatus.textContent=error.message}
+    });
+    const loadRepository=async()=>{
+      try{
+        const remote=await readRepositoryFile(token);
+        if(Object.keys(remote.data).length===0&&Object.keys(localSaved).length){saved=localSaved;applySaved();if(token){pendingLocalChanges=true;await writeRepositoryFile();notify('Przeniesiono dotychczasowe skróty do repozytorium.')}else{pendingLocalChanges=true;notify('Znaleziono skróty lokalne. Połącz GitHub, aby przenieść je do repo.')}}
+        else{saved=remote.data;localStorage.setItem(STORAGE_KEY,JSON.stringify(saved));pendingLocalChanges=false;applySaved();notify('Skróty wczytane z GitHub.')}
+      }catch(error){saved=localSaved;pendingLocalChanges=Object.keys(localSaved).length>0;applySaved();if(token)notify(`${error.message} Używam lokalnej kopii.`);else notify('Nie udało się wczytać shortcuts.json z GitHub.')}
+      if(pendingLocalChanges)decodeButton.hidden=false;
+      if(token)githubButton.setAttribute('aria-label','Ustawienia — GitHub połączono');githubButton.title='Ustawienia — GitHub połączono';
+    };
+    loadRepository();
+  </script>
 </body>
 </html>
+
+
+
+
+
+
+
 
 
 
