@@ -53,6 +53,12 @@
     "icon": "custom",
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\">\n  \n  <path d=\"M 55 57 H 38 V 143 H 55\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />\n  \n  \n  <path d=\"M 145 57 H 162 V 143 H 145\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\" />\n  \n  \n  <path d=\"M 80 73 C 86 64, 102 61, 113 67 C 124 73, 125 88, 114 97 C 105 104, 99 107, 99 115\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"16\" stroke-linecap=\"round\" />\n  \n  \n  <circle cx=\"99\" cy=\"136\" r=\"8.5\" fill=\"#FFFFFF\" />\n</svg>"
   },
+  "12": {
+    "name": "Chess.com",
+    "url": "https://www.chess.com/",
+    "icon": "custom",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\" width=\"200\" height=\"200\">\n  <path fill=\"#FFFFFF\" d=\"\n    M 100 10\n    C 84 10, 71 23, 71 39\n    C 71 49, 76 58, 83 63\n    L 62 78\n    C 62 84, 63 90, 65 95\n    L 84 95\n    C 84 114, 71 131, 56 142\n    C 44 151, 39 164, 39 178\n    C 39 186, 66 190, 100 190\n    C 134 190, 161 186, 161 178\n    C 161 164, 156 151, 144 142\n    C 129 131, 116 114, 116 95\n    L 135 95\n    C 137 90, 138 84, 138 78\n    L 117 63\n    C 124 58, 129 49, 129 39\n    C 129 23, 116 10, 100 10 Z\n  \" />\n</svg>"
+  },
   "14": {
     "name": "Conflictly",
     "url": "https://www.conflictly.app/",
